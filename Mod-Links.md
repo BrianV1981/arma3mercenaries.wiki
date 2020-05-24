@@ -22,9 +22,7 @@ GRAD Fortifications is an object placement system similar to Plank, but more use
 
 [LambsDanger](https://github.com/nk3nny/LambsDanger) stated goal is to: Make buildings part of the AI tactical landscape. Improve AI feedback by creating clearly distinct AI states. Seamless integration with vanilla, ACE3, and modded assets.
 
-[LAMBS_RPG](https://steamcommunity.com/sharedfiles/filedetails/?id=1858070328) is a config level tweak shoulder-fired launchers and SPG9 vehicle-mounted recoilless cannon. The AI will act more aggressively when equipped with these weapons.
-
-RPG7 weapon and ammunition configs are tweaked to allow the AI to target air vehicles and ground infantry. It increases AI inaccuracy and adds a more powerful cosmetic effect on shooting. RPG32 is tweaked to allow the AI to target air vehicles and infantry. MAAWS is tweaked to allow the AI to target infantry. SPG9 recoilless cannon ammunition is tweaked to allow shots against infantry.
+[LAMBS_RPG](https://steamcommunity.com/sharedfiles/filedetails/?id=1858070328) is a config level tweak to shoulder-fired launchers and SPG9 vehicle-mounted recoilless cannons. RPG7 weapon and ammunition configs are tweaked to allow the AI to target air vehicles and ground infantry. It increases AI inaccuracy and adds a more powerful cosmetic effect on shooting. RPG32 is tweaked to allow the AI to target air vehicles and infantry. MAAWS is tweaked to allow the AI to target infantry. SPG9 recoilless cannon ammunition is tweaked to allow shots against infantry. The AI will act more aggressively when equipped with these weapons.
 
 [LAMBS_Suppression](https://steamcommunity.com/sharedfiles/filedetails/?id=1808238502) is a small mod that alters Arma AI Brain config settings to create an AI more susceptible to suppression and stress. The overall goal is to increase the duration of firefights without sacrificing first hit deadliness.
 
