@@ -7,9 +7,9 @@ This is a collection of mods that helped build arma3mercenaries
 
 [ACEX](https://github.com/acemod/ACEX) is an extra package to compliment the ACE3 modification for Arma 3. It contains additional components on top of the ACE3 modification that provide extra functionality and is entirely optional.
 
-[grad-listBuymenu - logistical support](https://github.com/gruppe-adler/grad-listBuymenu) is a cla﻿ss based buy menu, very versatile, categories, pictures, descriptions, buy-permissions
+[grad-listBuymenu](https://github.com/gruppe-adler/grad-listBuymenu) is a cla﻿ss based buy menu, very versatile, categories, pictures, descriptions, buy-permissions
 
-[grad-moneyMenu - logistical support](https://github.com/gruppe-adler/grad-moneyMenu) is a money framework, can be used in conjunction with listbuymenu or standalone, give money to players, take money from (dead/captured) players, store money in containers, bank accounts
+[grad-moneyMenu](https://github.com/gruppe-adler/grad-moneyMenu) is a money framework, can be used in conjunction with listbuymenu or standalone, give money to players, take money from (dead/captured) players, store money in containers, bank accounts
 
 [grad-fortifications](https://github.com/gruppe-adler/grad-fortifications)
 GRAD Fortifications is an object placement system similar to Plank, but more user friendly for mission creators and players.
