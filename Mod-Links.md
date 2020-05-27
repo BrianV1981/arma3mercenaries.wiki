@@ -29,7 +29,3 @@ GRAD Fortifications is an object placement system similar to Plank, but more use
 [LAMBS_Turrets](https://steamcommunity.com/sharedfiles/filedetails/?id=1862208264) mod tweaks many turret based weapons (including static HMGs) to increase dispersion, especially at shorter ranges.
 
 [cf_bai](https://github.com/BrightCandle/cf_bai) is a dynamic AI mod that adjusts the AI sub-skills based on the thickness of the foliage, what the unit can see, suppression of the unit, and also now takes into account followup shots.
-
-[IgiLoad script - logistical support](https://forums.bohemia.net/forums/topic/163358-igiload-script-logistical-support/) main task is to allow the delivery of supplies to units away from the base. In short, transport boxes with ammunition, weapons, or anything else (what you put in the box) using vehicles.
-
-[BoxLoader](https://github.com/VurtualRuler98/BoxLoader/tree/master/addons/boxloader) is a mod based around Arma 3's Vehicle in Vehicle loading, adding actions to support the loading of ammo boxes and containers into vehicles with Vehicle in Vehicle transportation space. Boxloader works with both vanilla and mod vehicles that are properly configured with VIV transport capabilities, such as some vehicles from RHS or CUP. Boxloader uses Arma's built-in Vehicle in Vehicle functionality, which supports the loading of most ammo boxes and physics objects.
