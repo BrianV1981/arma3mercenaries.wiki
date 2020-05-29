@@ -1,4 +1,4 @@
-This is a collection of mods that helped build arma3mercenaries
+This is a collection of mods that are utilized in arma3mercenaries!
 
 [ALiVE](https://github.com/ALiVEOS/ALiVE.OS)
 (Advanced Light Infantry Virtual Environment) is an easy to use modular mission framework that provides everything players and mission makers need to quickly set up and run realistic military operations in almost any scenario, including command, combat support, service support, logistics and more.
