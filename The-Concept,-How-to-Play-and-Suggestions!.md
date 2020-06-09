@@ -6,7 +6,7 @@ This is not an hourly job! You will have to earn your keep, or pack up and go ho
 - Disabling Installations = 5,000 Cr.
 - Completing ALiVE OPCOM tasks = 50,000 Cr. (some "missions" have multiple task completions!)
 
-If you have a rough start, no worries, Constellis Holdings Inc. provides does offer some "free" starter items, such as a rangemaster outfit, a sub-machine gun, a handgun, some ammo and a quad to travel.
+If you have a rough start, no worries, Constellis Holdings Inc. does provide some free "you're a scrub" items, such as a rangemaster outfit, a sub-machine gun, a handgun, some ammo, and a quad to travel along with a few other odds and ends.
 
 Now, you know how to make money, next would be knowing what you can do with it. You will notice "Black Market Computers" marked on the map. This is where you can purchase whatever it is that you need. There are more than just weapons on the black market. Vehicles, med supplies, food, HALO drops (group and solo), ALiVE combat support (for limited times), and fortification and logistical supplies.
 
