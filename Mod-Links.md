@@ -29,3 +29,25 @@ GRAD Fortifications is an object placement system similar to Plank, but more use
 [LAMBS_Turrets](https://steamcommunity.com/sharedfiles/filedetails/?id=1862208264) mod tweaks many turret based weapons (including static HMGs) to increase dispersion, especially at shorter ranges.
 
 [cf_bai](https://github.com/BrightCandle/cf_bai) is a dynamic AI mod that adjusts the AI sub-skills based on the thickness of the foliage, what the unit can see, suppression of the unit, and also now takes into account followup shots.
+
+[Vcom AI](https://github.com/genesis92x/VcomAI-3.0)
+Advanced AI Direction and Threats
+- AI will clear garrisoned buildings
+- AI will automatically generate waypoints for more interesting and varied combat (AI will not do this if they have certain pre-placed waypoints or more than 1 move waypoint)
+- AI move dynamically from cover to cover while following waypoints
+- AI will call for on-map artillery for support
+- AI will call for reinforcements proportional to the enemy threat
+- AI will garrison structures temporarily in combat, if able
+- AI will look for nearby static weapons to man
+- AI will automatically deploy/pack static weapons
+- AI will use satchels to drop buildings, or setup traps for enemies
+- AI will use mines to on roads, in buildings, or wherever, to stop enemy movement
+- AI will change formations depending on the environment
+- AI will attempt to heal themselves or others when out of combat
+- AI will attempt to rearm themselves from dead bodies, vehicles, and etc when low
+- AI will steal empty or unlocked vehicles
+- AI have a chance to ragdoll when shot, causing them to fall over briefly
+- AI have an enhanced ability to hear and respond to gunfire from a distance
+- AI will respond differently from a weapon that is suppressed or not
+- AI on a hold waypoint will garrison a structure indefinitely, or until provided another order
+- AI, with NVGs, will be able to see your IR laser and respond accordingly. Be careful where you point that thing!
