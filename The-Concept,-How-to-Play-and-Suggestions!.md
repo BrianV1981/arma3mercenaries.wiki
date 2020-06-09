@@ -3,6 +3,7 @@ The general idea behind arma3mercenaries is that we are...wait for it...mercenar
 This is not an hourly job! You will have to earn your keep, or pack up and go home! There are currently a few ways to generate "credits" or in-game currency. First, by simply killing an opposing faction (CSAT and FIA). Second, by gathering "intel" (dropped documents from dead enemies or interrogating civilians) on the location of insurgent installations (recruitment HQ's, IED factories, etc.) and disabling them. Third, by completing ALiVE OPCOM tasks.
 
 - Kills = 0-5,000 Cr.
+- killing "frindlies" = -5000 Cr.
 - Disabling Insurgency Installations = 5,000 Cr.
 - Completing ALiVE OPCOM tasks = 50,000 Cr. (some "missions" have multiple task completions!)
 
