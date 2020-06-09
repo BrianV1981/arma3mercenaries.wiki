@@ -18,4 +18,4 @@ Fortification and logistical supplies are a huge part of being able to set up ou
 
 My best suggestion is to dive in and start to experiment! I look forward to seeing you out on the battlefield!
 
-TO BE CONTINUED! COME BACK LATER, HOPEFULLY, I WILL HAVE THIS FINISHED BY THEN :)
+**TO BE CONTINUED! COME BACK LATER, HOPEFULLY, I WILL HAVE THIS FINISHED BY THEN :)**
