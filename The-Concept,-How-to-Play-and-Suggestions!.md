@@ -12,6 +12,10 @@ Now, you know how to make money, next would be knowing what you can do with it. 
 
 > **Tip:** _After purchasing items or fortifications, you can retrieve them from the military green huron container located outside near the black market computers' location._
 
-Fortification and logistical supplies are a huge part of being able to set up out on the battlefield without having to constantly return back to the "Lighthouse" or "Fort MAGA". You can buy fortifications such as sandbags, h-barriers, concrete walls, bunkers. You can also buy rearm, repair, and refueling fortifications. My best suggestion is to dive in and start to experiment!
+Fortification and logistical supplies are a huge part of being able to set up out on the battlefield without having to constantly return back to the "Lighthouse" or "Fort MAGA". You can buy fortifications such as sandbags, h-barriers, concrete walls, bunkers, etc. You can also buy rearm, repair, and refueling fortifications as well as STATIC WEAPONS.
+
+> **Tip:** _There are 2 ways to move structures once they have been built. One is with the ACE interaction menu, the other is with ALiVE logistics, which can be activated and deactivated from the ALiVE menu (default key is the APP key, usually to the right of the right windows key and to the left of the right control key._
+
+My best suggestion is to dive in and start to experiment! I look forward to seeing you out on the battlefield!
 
 TO BE CONTINUED! COME BACK LATER, HOPEFULLY, I WILL HAVE FINISHED BY THEN :)
