@@ -10,6 +10,8 @@ If you have a rough start, no worries, Constellis Holdings Inc. provides does of
 
 Now, you know how to make money, next would be knowing what you can do with it. You will notice "Black Market Computers" marked on the map. This is where you can purchase whatever it is that you need. There are more than just weapons on the black market. Vehicles, med supplies, food, HALO drops (group and solo), ALiVE combat support (for limited times), and fortification and logistical supplies.
 
+**Tip:**_After purchasing items or fortifications, you can retrieve them from the military green huron container located outside near the black market computers' location. _
+
 Fortification and logistical supplies are a huge part of being able to set up out on the battlefield without having to constantly return back to the "Lighthouse" or "Fort MAGA". You can buy fortifications such as sandbags, h-barriers, concrete walls, bunkers. You can also buy rearm, repair, and refueling fortifications. My best suggestion is to dive in and start to experiment!
 
 TO BE CONTINUED! COME BACK LATER, HOPEFULLY, I WILL HAVE FINISHED BY THEN :)
