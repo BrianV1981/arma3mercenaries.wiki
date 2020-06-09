@@ -15,7 +15,7 @@ Now, you know how to make money, next would be knowing what you can do with it. 
 
 Fortification and logistical supplies are a huge part of being able to set up out on the battlefield without having to constantly return back to the "Lighthouse" or "Fort MAGA". You can buy fortifications such as sandbags, h-barriers, concrete walls, bunkers, etc. You can also buy rearm, repair, and refueling fortifications as well as STATIC WEAPONS.
 
-> **Tip:** _There are 2 ways to move structures once they have been built. One is with the ACE interaction menu, the other is with ALiVE logistics. Alive logistics can be activated and deactivated from the ALiVE menu (default key is the APP key,  If you do not have that key you can map it to any other key once in-game by going to Configure >> Controls >> Configure Addons >> Addon: ALiVE.).
+> **Tip:** _There are 2 ways to move structures once they have been built. One is with the ACE interaction menu, the other is with ALiVE logistics. Alive logistics can be activated and deactivated from the ALiVE menu (default key is the APP key,  If you do not have that key you can map it to any other key once in-game by going to Configure >> Controls >> Configure Addons >> Addon: ALiVE.)._
 
 My best suggestion is to dive in and start to experiment! I look forward to seeing you out on the battlefield!
 
