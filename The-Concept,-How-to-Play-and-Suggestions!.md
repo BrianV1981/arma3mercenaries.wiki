@@ -4,8 +4,8 @@ This is not an hourly job! You will have to earn your keep, or pack up and go ho
 
 - Kills = 0 to 5,000 Cr. (random)
 - killing "frindlies" = -5000 Cr. 
-- Disabling Insurgency Installations = 5,000 Cr. (multiple "installations" can be found in one structure!)
-- Completing ALiVE OPCOM tasks = 50,000 Cr. (some "missions" have multiple task completions!)
+- Disabling Insurgency Installations = 0 to 5,000 Cr. (random) (multiple "installations" can be found in one structure!)
+- Completing ALiVE OPCOM tasks = 50,000 Cr. (some "missions" have multiple task payouts!)
 
 If you have a rough start, no worries, Constellis Holdings Inc. does provide some free "you're a scrub" items, such as a rangemaster outfit, a sub-machine gun, a handgun, some ammo, and a quad to travel along with a few other odds and ends.
 
