@@ -1,68 +1,23 @@
-# Welcome to arma3mercenaries
+The general idea behind arma3mercenaries is that we are...wait for it...mercenaries! In this scenario, you have been hired by [Constellis Holdings Inc. Security Division](https://constellis.com/) to assist NATO and Syndicate forces with various objectives against CSAT and FIA. CSAT and NATO are utilizing traditional combat tactics, while FIA and Syndicat are utilizing insurgency type tactics. 
 
-**Arma3mercenaries** is a sandbox-style COOP scenario in Arma 3 where players step into the roles of mercenaries engaged in varied operations. The mission is set in a dynamically evolving battlefield controlled by sophisticated AI systems that direct combat and logistics operations.
+This is not an hourly job! You will have to earn your keep, or pack up and go home! There are currently a few ways to generate "credits" or in-game currency. First, by simply killing an opposing faction (CSAT and FIA). Second, by gathering "intel" (dropped documents from dead enemies or interrogating civilians) on the location of insurgent installations (recruitment HQ's, IED factories, etc.) and disabling them. Third, capturing and transporting civilian insurgents (wearing a "Suicide Vest") to Fort MAGA "Enhanced Interrogation" holding pen. Fourth, by completing ALiVE OPCOM tasks.
 
-## Key Features
+- Kills = 0 to 5,000 Cr. (random)
+- killing "frindlies" = -5000 Cr. 
+- Disabling Insurgency Installations = 0 to 5,000 Cr. (random) (multiple "installations" can be found in one structure!)
+- Delivering captured civilian insurgents to Fort MAGA =  0 to 5,000 Cr. (random) 
+- Completing ALiVE OPCOM tasks = 50,000 Cr. (some "missions" have multiple task payouts!)
 
-### Dynamic Battlefield
-- **ALiVE AI Commanders (OPCOM):** Automatically plan and react to tactical situations, simulating a realistic command structure.
-- **Virtual Profile System:** Supports thousands of units with minimal performance impact, providing a rich, populated battlefield.
+If you have a rough start, no worries, Constellis Holdings Inc. does provide some free "you're a scrub" items, such as a rangemaster outfit, a sub-machine gun, a handgun, some ammo, and a quad to travel along with a few other odds and ends.
 
-### Comprehensive Economic System
-- **Earn Credits:** Through kills (0 to 5,000 Cr), delivering insurgents (10,000 to 15,000 Cr), and penalties for friendly fire (-50,000 Cr).
-- **Spend Credits:** At Black Market Computers for weapons, vehicles, supplies, and more.
+Now, you know how to make money, next would be knowing what you can do with it. You will notice "Black Market Computers" marked on the map. This is where you can purchase whatever it is that you need. There are more than just weapons on the black market. Vehicles, med supplies, food, HALO drops (group and solo), ALiVE combat support (for limited times), and fortification and logistical supplies.
 
-### Extensive Logistics and Supply System
-- **Persistent Storage:** Vehicles, weapons, and supplies are stored persistently across sessions.
-- **Customizable Bases:** Purchase and deploy fortifications and logistical supplies like rearm, repair, and refueling stations.
+> **Tip:** _After purchasing items or fortifications, you can retrieve them from the military green huron container located outside near the black market computers' location._
 
-### Survival Elements
-- **Ration System:** Players must manage hunger and thirst to survive.
+Fortification and logistical supplies are a huge part of being able to set up out on the battlefield without having to constantly return back to the "Lighthouse" or "Fort MAGA". You can buy fortifications such as sandbags, h-barriers, concrete walls, bunkers, etc. You can also buy rearm, repair, and refueling fortifications as well as STATIC WEAPONS.
 
-### Interrogation System
-Unique to arma3mercenaries, the interrogation system allows forT players to extract information from captured AI units, adding a layer of strategic depth and complexity:
-- **Mechanics:** Interrogate AI units until death.
-- **Rewards:** Interrogations yield financial rewards. Successful interrogations that yield information that leads to an HVT, or is an HVT themselves, could return substantial financial rewards!
+> **Tip:** _There are 2 ways to move structures once they have been built. One is with the ACE interaction menu, the other is with ALiVE logistics. Alive logistics can be activated and deactivated from the ALiVE menu (default key is the APP key,  If you do not have that key you can map it to any other key once in-game by going to Configure >> Controls >> Configure Addons >> Addon: ALiVE.)._
 
-### High-Level Persistence
+My best suggestion is to dive in and start to experiment! I look forward to seeing you out on the battlefield!
 
-In **arma3mercenaries**, all aspects related to players and their resources are fully persistent, ensuring your progress, strategies, and resources are saved and carry over across your gaming sessions. This persistence is designed to be standalone, meaning it operates independently without interfering with any other systems or mods such as ALiVE or dynamic spawning systems.
-
-- **Persistent Wallet and Banking System:** Manage your finances through a detailed economic system that remembers your balance and transactions.
-- **Persistent Player Inventory:** All items and equipment are remembered and will be exactly as you left them, session after session.
-- **Persistent Player Groups:** Group formations are saved, allowing you to maintain the same team dynamics over time.
-- **Persistent Player Group Member Inventories:** Each member’s inventory is saved, ensuring that your team's resources are consistently available.
-- **Persistent Vehicles Garages:** Vehicles stored in garages are saved, including their state and inventory, ready for your next session.
-- **Persistent Open World Player-owned Vehicles:** Vehicles left on the battlefield are saved, including their state and inventory, ready for your next session.
-- **Persistent Open World Player-owned Static Weapons:** Static weapons placed in the world are also persistent, ready for use at any time.
-- **Persistent Fortification System:** Build custom bases and Forward Operating Bases (FOBs) that are persistent, allowing for long-term strategic planning.
-- **Persistent Player Fortifications Containers:** Storage containers and other logistic elements remain in place, just as you arranged them.
-
-## Mission Overview
-
-As mercenaries, you are tasked by Constellis Holdings Inc. to assist NATO and Syndicate forces against CSAT and FIA insurgents. Missions vary from direct combat to strategic base fortification and resource management.
-
-## Special Highlight: Interrogation System
-
-The interrogation system in arma3mercenaries is a standout feature, designed to offer an immersive and morally engaging experience. Here’s how it works:
-
-- **Dynamic Interaction:** Initiate interrogations using an `addAction` on captured enemies.
-- **Realistic Consequences:** Interrogations cause health degradation to the AI, reflecting the harsh realities of war.
-- **Financial Incentive:** Completing an interrogation provides a significant credit boost, funding further mercenary activities.
-
-## How to Get Started
-
-1. **Initial Setup:** You're equipped with basic survival gear and a means to earn more through engagement.
-3. **Hunt Down HVTs:** Interrogate civilians until you find an HVT or information that will lead you to an HVT.
-2. **Explore and Expand:** Utilize the credits earned to build defenses and purchase advanced gear.
-4. **Capture and Defend Sectors:** UCapture and hold important sectors to help NATO push into enemy territory.
-5. **Engage in Missions:** Follow OPCOM's assignments or request new tasks as desired.
-
-## Tips for Success
-
-- **Adapt and Overcome:** The dynamic battlefield requires a flexible approach to tactics and strategy.
-- **Collaborate:** Teamwork is crucial in managing larger operations and defenses.
-- **Experiment:** The sandbox nature of the game encourages creative problem-solving.
-
-Dive into the arma3mercenaries experience, where every decision shapes the course of your mercenary career!
-
+**TO BE CONTINUED! COME BACK LATER, HOPEFULLY, I WILL HAVE THIS FINISHED BY THEN :)**
